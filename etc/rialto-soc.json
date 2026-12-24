@@ -1,0 +1,14 @@
+{
+    "extraEnvVariables": [
+        "LD_PRELOAD=/usr/lib/libwesteros_gl.so.0",
+        "WESTEROS_SINK_USE_ESSRMGR=1",
+        "WESTEROS_SINK_USE_FREERUN=1",
+        "WESTEROS_GL_USE_GENERIC_AVSYNC=1",
+        "WESTEROS_GL_USE_REFRESH_LOCK=1",
+        "WESTEROS_DRM_CARD=/dev/dri/card1",
+        "WESTEROS_GL_GRAPHICS_MAX_SIZE=1920x1080",
+        "PLAYERSINKBIN_USE_WESTEROSSINK=1",
+        "AAMP_ENABLE_WESTEROS_SINK=1",
+        "WESTEROS_GL_NO_VBLANK=1"
+    ]
+}
